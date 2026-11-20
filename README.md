@@ -1,4 +1,4 @@
-# Docket SEO for Gemini CLI
+# Check Engine SEO (formerly Docket SEO) for Gemini CLI
 
 Free, read-only SEO checks of any public web page, as a Gemini CLI extension. It connects to the remote MCP server at
 `https://mcp.docketseo.app/mcp`; nothing runs on your computer and there is no account or key.
@@ -9,7 +9,7 @@ gemini extensions install https://github.com/mattkerr09/docket-seo
 
 Then ask, for example:
 
-- "Check docketseo.app/pricing/ for SEO problems and tell me what to fix first."
+- "Check checkengineseo.com/pricing/ for SEO problems and tell me what to fix first."
 - "Which AI crawlers can read example.com?"
 - "Trace the redirects from http://example.com and check its security headers."
 - "Will this title get cut off in Google: 'Emergency plumber in Grand Rapids, open 24 hours a day'?"
@@ -25,7 +25,7 @@ Then ask, for example:
 | `preview_search_snippet` | Where a search result would cut off a title and description (fetches nothing) |
 
 All five are read-only. What the server receives and keeps is on the privacy page:
-https://docketseo.app/legal/privacy/ (the server keeps nothing about the sites checked).
+https://checkengineseo.com/legal/privacy/ (the server keeps nothing about the sites checked).
 
-Made by Kerr & Company LLC, the makers of Docket SEO (https://docketseo.app). Support: support@docketseo.app.
-The same server is also listed in Claude's connector directory and works in any MCP client: https://docketseo.app/ai-assistants/
+Made by Kerr & Company LLC, the makers of Check Engine SEO (https://checkengineseo.com). Support: support@docketseo.app.
+The same server is also listed in Claude's connector directory and works in any MCP client: https://checkengineseo.com/ai-assistants/

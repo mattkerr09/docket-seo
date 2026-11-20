@@ -1,4 +1,4 @@
-# Docket SEO tools
+# Check Engine SEO tools
 
 Five read-only tools check public web pages. Each takes a page address (https:// is assumed if left out).
 
