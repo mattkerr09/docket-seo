@@ -3,7 +3,7 @@
 Free, read-only SEO checks of any public web page, as a Gemini CLI extension. It connects to the remote MCP server at
 `https://mcp.docketseo.app/mcp`; nothing runs on your computer and there is no account or key.
 
-The full app for Mac and Windows: **50% off, only $19.50 until December 24, then 33% off, only $26.13 until January 31.** [checkengineseo.com](https://checkengineseo.com/?utm_source=github)
+The full app for Mac and Windows: **27% off, only $28.47 until January 31.** [checkengineseo.com](https://checkengineseo.com/?utm_source=github)
 
 ```
 gemini extensions install https://github.com/mattkerr09/docket-seo
